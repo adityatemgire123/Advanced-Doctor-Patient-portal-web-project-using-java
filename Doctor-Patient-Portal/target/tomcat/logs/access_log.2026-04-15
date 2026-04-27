@@ -1,0 +1,3 @@
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:00:17:32 +0530] "GET /Doctor-Patient-Portal/user_appointment.jsp HTTP/1.1" 200 9626 http-bio-8081-exec-6 42
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:00:17:32 +0530] "GET /Doctor-Patient-Portal/img/doc3.jpg HTTP/1.1" 304 - http-bio-8081-exec-6 2
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:00:17:32 +0530] "GET /Doctor-Patient-Portal/img/hospital1.jpg HTTP/1.1" 304 - http-bio-8081-exec-6 2
